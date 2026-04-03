@@ -1,0 +1,1 @@
+import{j as e}from"./index-eV6joe4K.js";const r=({title:x,subtitle:t})=>e.jsxs("div",{className:"text-center py-12",children:[e.jsx("h1",{className:"text-4xl font-bold text-foreground mb-3",children:x}),t&&e.jsx("p",{className:"text-muted-foreground text-lg max-w-2xl mx-auto",children:t})]});export{r as P};
